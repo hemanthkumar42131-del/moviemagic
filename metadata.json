@@ -1,0 +1,10 @@
+{
+  "name": "Remix Movie Magic",
+  "description": "Smart movie ticket booking platform with AI recommendations, natural language search, concierge chatbot, interactive theatre map, smart seat selection, food pre-ordering, digital QR tickets, and admin analytics.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
